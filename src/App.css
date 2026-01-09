@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  display: flex; /* If this is 'place-items: center', it will shrink your app */
+  min-width: 100vw;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%; /* Ensure the React root takes the full width */
+}
